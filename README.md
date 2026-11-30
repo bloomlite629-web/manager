@@ -26,11 +26,11 @@ BloomZones Manager is a server administration project designed to simplify selec
 
 Run the following command on your Ubuntu server:
 
-bash <(curl -fsSL https://raw.githubusercontent.com/Andreapeter769-lgtm/manager/main/install.sh)
+bash <(curl -fsSL https://raw.githubusercontent.com/bloomlite629-web/manager/main/install.sh)
 
 Alternatively, download the installer first:
 
-curl -fsSL https://raw.githubusercontent.com/Andreapeter769-lgtm/manager/main/install.sh -o install.sh
+curl -fsSL https://raw.githubusercontent.com/bloomlite629-web/manager/main/install.sh -o install.sh
 
 Review the script before running it.
 
