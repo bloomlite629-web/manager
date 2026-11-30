@@ -10,8 +10,8 @@ fi
 echo "Installing BLOOMTECH Manager..."
 
 # URLs (IPv4 forced to avoid GitHub IPv6 issues)
-MENU_URL="https://raw.githubusercontent.com/Andreapeter769-lgtm/manager/main/menu.sh"
-SSHD_URL="https://raw.githubusercontent.com/Andreapeter769-lgtm/manager/main/ssh"
+MENU_URL="https://raw.githubusercontent.com/bloomlite629-web/manager/main/menu.sh"
+SSHD_URL="https://raw.githubusercontent.com/bloomlite629-web/manager/main/ssh"
 
 # Helper to download files (supports both curl and wget)
 download_file() {
