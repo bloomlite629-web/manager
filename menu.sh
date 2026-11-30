@@ -75,7 +75,7 @@ PANEL_HTML_FILE="$DB_DIR/panel/index.html"
 PANEL_CONF="$DB_DIR/panel.conf"
 PANEL_SERVICE_FILE="/etc/systemd/system/BloomZones-panel.service"
 PANEL_PORT=44380
-PANEL_REPO_BASE="https://raw.github.com/Andreapeter769-lgtm/manager/raw/branch/main/panel"
+PANEL_REPO_BASE="https://raw.github.com/bloomlite629-web/manager/raw/branch/main/panel"
 
 # --- ZiVPN Variables ---
 ZIVPN_DIR="/etc/zivpn"
